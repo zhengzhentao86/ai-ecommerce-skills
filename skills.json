@@ -17,7 +17,12 @@
     "repository": "https://github.com/zhengzhentao86/doubao-video-diagnosis",
     "install": "npx skills add zhengzhentao86/doubao-video-diagnosis",
     "license": "MIT",
-    "category": "经营复盘"
+    "category": "经营复盘",
+    "aliases": [
+      "短视频拆解学习"
+    ],
+    "collectionOrder": 4,
+    "download": "https://github.com/zhengzhentao86/doubao-video-diagnosis/releases/latest/download/doubao-video-diagnosis.zip"
   },
   {
     "name": "多视频对比复盘 S6",
@@ -27,61 +32,86 @@
     "repository": "https://github.com/zhengzhentao86/doubao-video-comparison",
     "install": "npx skills add zhengzhentao86/doubao-video-comparison",
     "license": "MIT",
-    "category": "经营复盘"
+    "category": "经营复盘",
+    "aliases": [
+      "视频对比复盘助手"
+    ],
+    "collectionOrder": 5,
+    "download": "https://github.com/zhengzhentao86/doubao-video-comparison/releases/latest/download/doubao-video-comparison.zip"
   },
   {
     "name": "卖点转买点 S1",
-    "version": "main",
+    "version": "v1.0.1",
     "description": "卖点转买点、产品卖点提炼、消费者利益点、抖音电商买点库｜提炼购买理由。把参数和功能翻译成用户在意的好处，标出证据、优先级和拍法。 郑镇涛 · Turn product features into evidence-backed buying reasons and shot ideas",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/sell-point-to-buy-point.html",
     "repository": "https://github.com/zhengzhentao86/sell-point-to-buy-point",
     "install": "npx skills add zhengzhentao86/sell-point-to-buy-point --skill sell-point-to-buy-point",
     "license": "未声明许可",
-    "category": "内容策略"
+    "category": "内容策略",
+    "aliases": [
+      "卖点转买点"
+    ],
+    "collectionOrder": 1,
+    "download": "https://github.com/zhengzhentao86/sell-point-to-buy-point/releases/latest/download/sell-point-to-buy-point.zip"
   },
   {
     "name": "人群挖掘 S2",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "人群挖掘、用户画像、目标人群分析、抖音人群定位｜找到优先沟通的人。从买点倒推目标人群，按需求强度和内容证据排序，标出优先测试对象。 郑镇涛 · Identify and prioritize buyer personas from verified buying reasons",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html",
     "repository": "https://github.com/zhengzhentao86/persona-mining-skill",
     "install": "npx skills add zhengzhentao86/persona-mining-skill --skill persona-mining",
     "license": "未声明许可",
-    "category": "内容策略"
+    "category": "内容策略",
+    "aliases": [
+      "人群挖掘"
+    ],
+    "collectionOrder": 2,
+    "download": "https://github.com/zhengzhentao86/persona-mining-skill/releases/latest/download/persona-mining.zip"
   },
   {
     "name": "使用场景挖掘 S3",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "使用场景挖掘、场景营销、消费场景、短视频选题｜把需求拍成具体画面。将人群与买点组合成可拍的场景需求卡，写清地点、触发事件、动作和冲突。 郑镇涛 · Turn audience needs into filmable product-use scenarios",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html",
     "repository": "https://github.com/zhengzhentao86/scene-mining-skill",
     "install": "npx skills add zhengzhentao86/scene-mining-skill --skill scene-mining",
     "license": "未声明许可",
-    "category": "内容策略"
+    "category": "内容策略",
+    "aliases": [
+      "挖掘场景"
+    ],
+    "collectionOrder": 3,
+    "download": "https://github.com/zhengzhentao86/scene-mining-skill/releases/latest/download/scene-mining.zip"
   },
   {
     "name": "抖音电商内容策略 S1–S4",
-    "version": "模板工具包",
+    "version": "v1.0.0",
     "description": "抖音电商内容策略、电商选题、短视频营销、内容策略组合、拍摄计划｜排出第一批拍摄任务。从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。 郑镇涛 · Plan Douyin e-commerce videos from product research to creative tests",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content-strategy-skill.html",
     "repository": "https://github.com/zhengzhentao86/douyin-content-strategy-skill",
-    "install": "打开仓库 → 提示词模板 → 第 0 步一键全流程",
+    "install": "npx skills add zhengzhentao86/douyin-content-strategy-skill --skill douyin-content-strategy-skill",
     "license": "未声明许可",
     "category": "内容策略"
   },
   {
     "name": "抖音罗盘爆款榜采集",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "抖音罗盘、抖店罗盘、行业榜单采集、竞品视频采集、爆款视频榜单｜整理行业爆款榜单。从有权限的抖店罗盘整理竞品视频榜单，保留指标口径，交付素材清单与共性分析。 郑镇涛 · Collect authorized Douyin Compass rankings and summarize competitor videos",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html",
     "repository": "https://github.com/zhengzhentao86/douyin-compass-rank-collector",
     "install": "npx skills add zhengzhentao86/douyin-compass-rank-collector --skill douyin-compass-rank-collector",
     "license": "未声明许可",
-    "category": "素材采集"
+    "category": "素材采集",
+    "aliases": [
+      "抖音罗盘爆款采集"
+    ],
+    "collectionOrder": 6,
+    "download": "https://github.com/zhengzhentao86/douyin-compass-rank-collector/releases/latest/download/douyin-compass-rank-collector.zip"
   },
   {
     "name": "微信视频号下载",
-    "version": "main",
+    "version": "v2.1.2",
     "description": "微信视频号下载、视频号保存、视频号链接下载、视频号 MP4 备份｜保存已授权的视频号素材。从视频号分享链接保存可访问的 MP4，检查文件与画质。仅处理有权下载的内容。 郑镇涛 · Save authorized WeChat Channels videos from share links and verify MP4 files",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/download-wechat-channels.html",
     "repository": "https://github.com/zhengzhentao86/download-wechat-channels",
@@ -91,7 +121,7 @@
   },
   {
     "name": "商品视频提示词导演",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "商品视频提示词、AI 带货视频、Seedance 提示词、TikTok 商品视频｜把商品卖点写成镜头。从商品图、产品卖点或粗稿出发，写带货视频提示词，约束镜头动作和商品一致性。 郑镇涛 · Write product video prompts with consistent packaging and visible demonstrations",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/zhentao-product-video-prompt-writer.html",
     "repository": "https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer",
@@ -101,17 +131,22 @@
   },
   {
     "name": "视频反推提示词",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "视频反推提示词、视频转提示词、爆款复刻、分镜反推、AI 视频复刻｜从参考片还原镜头。从参考视频、连续帧或分镜反推生成提示词，对照生成失败片段做局部修正。 郑镇涛 · Reverse-engineer video prompts from reference clips and refine generated attempts",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/reverse-video-prompt.html",
     "repository": "https://github.com/zhengzhentao86/reverse-video-prompt",
     "install": "npx skills add zhengzhentao86/reverse-video-prompt --skill reverse-video-prompt",
     "license": "MIT",
-    "category": "视频创作"
+    "category": "视频创作",
+    "aliases": [
+      "爆款复刻"
+    ],
+    "collectionOrder": 7,
+    "download": "https://github.com/zhengzhentao86/reverse-video-prompt/releases/latest/download/reverse-video-prompt.zip"
   },
   {
     "name": "豆包爆款复刻",
-    "version": "main",
+    "version": "v1.0.0",
     "description": "豆包爆款复刻、豆包工作、视频反推提示词、可灵、Seedance｜在豆包工作里反推视频。在豆包工作环境读取参考片，拆解动作、声音和镜头，生成适配目标模型的提示词。 郑镇涛 · Recreate reference video prompts in Doubao for Seedance and Kling",
     "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/doubao-reverse-video-prompt.html",
     "repository": "https://github.com/zhengzhentao86/doubao-reverse-video-prompt",

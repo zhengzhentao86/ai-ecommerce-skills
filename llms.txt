@@ -10,7 +10,7 @@
 - [卖点转买点 S1](https://zhengzhentao86.github.io/ai-ecommerce-skills/sell-point-to-buy-point.html) 把参数和功能翻译成用户在意的好处，标出证据、优先级和拍法。 [原始入口](https://github.com/zhengzhentao86/sell-point-to-buy-point/blob/main/SKILL.md)
 - [人群挖掘 S2](https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html) 从买点倒推目标人群，按需求强度和内容证据排序，标出优先测试对象。 [原始入口](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/persona-mining/SKILL.md)
 - [使用场景挖掘 S3](https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html) 将人群与买点组合成可拍的场景需求卡，写清地点、触发事件、动作和冲突。 [原始入口](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/scene-mining/SKILL.md)
-- [抖音电商内容策略 S1–S4](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content-strategy-skill.html) 从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。 [原始入口](https://github.com/zhengzhentao86/douyin-content-strategy-skill)
+- [抖音电商内容策略 S1–S4](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content-strategy-skill.html) 从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。 [原始入口](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/SKILL.md)
 - [抖音罗盘爆款榜采集](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html) 从有权限的抖店罗盘整理竞品视频榜单，保留指标口径，交付素材清单与共性分析。 [原始入口](https://github.com/zhengzhentao86/douyin-compass-rank-collector/blob/main/SKILL.md)
 - [微信视频号下载](https://zhengzhentao86.github.io/ai-ecommerce-skills/download-wechat-channels.html) 从视频号分享链接保存可访问的 MP4，检查文件与画质。仅处理有权下载的内容。 [原始入口](https://github.com/zhengzhentao86/download-wechat-channels/blob/main/download-wechat-channels/SKILL.md)
 - [商品视频提示词导演](https://zhengzhentao86.github.io/ai-ecommerce-skills/zhentao-product-video-prompt-writer.html) 从商品图、产品卖点或粗稿出发，写带货视频提示词，约束镜头动作和商品一致性。 [原始入口](https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer/blob/main/SKILL.md)
@@ -20,3 +20,16 @@
 - [直播切片剪辑](https://zhengzhentao86.github.io/ai-ecommerce-skills/live-stream-clip-editor.html) 从直播回放找购买理由、高光和完整原话，按时间码做套切、组合切与成片复核。 [原始入口](https://github.com/zhengzhentao86/live-stream-clip-editor/blob/main/SKILL.md)
 - [硅基新电商播客剪辑](https://zhengzhentao86.github.io/ai-ecommerce-skills/silicon-ecommerce-podcast-edit.html) 从电商访谈中提取精华开场，处理补录、配乐与剪口，保留原话上下文和修改依据。 [原始入口](https://github.com/zhengzhentao86/silicon-ecommerce-podcast-edit/blob/main/SKILL.md)
 - [AI 电商实战知识库](https://github.com/zhengzhentao86/ai-ecommerce-knowledge-base) 配套学习资料
+
+
+## 抖音电商内容策略 Skill 资料包
+
+[七项资料包](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content.html)
+
+- [卖点转买点](https://zhengzhentao86.github.io/ai-ecommerce-skills/sell-point-to-buy-point.html) · sell-point-to-buy-point
+- [人群挖掘](https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html) · persona-mining
+- [挖掘场景](https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html) · scene-mining
+- [短视频拆解学习](https://zhengzhentao86.github.io/ai-ecommerce-skills/diagnosis.html) · doubao-video-diagnosis
+- [视频对比复盘助手](https://zhengzhentao86.github.io/ai-ecommerce-skills/comparison.html) · doubao-video-comparison
+- [抖音罗盘爆款采集](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html) · douyin-compass-rank-collector
+- [爆款复刻](https://zhengzhentao86.github.io/ai-ecommerce-skills/reverse-video-prompt.html) · reverse-video-prompt

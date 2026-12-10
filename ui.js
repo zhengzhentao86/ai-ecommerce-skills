@@ -6,7 +6,7 @@ function filterCards(){
  const category=filters.find(b=>b.ariaPressed==='true').dataset.filter
  let count=0
  for(const card of cards){
-  const text=(card.dataset.search+card.textContent).toLowerCase()
+  const text=(card.dataset.search+' '+(card.dataset.alias||'')+' '+card.textContent).toLowerCase()
   card.hidden=(category!=='全部'&&category!==card.dataset.cat)||!terms.every(word=>text.includes(word))
   if(!card.hidden) count++
  }

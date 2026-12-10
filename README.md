@@ -4,6 +4,18 @@
 
 本仓库提供中文导航和任务示例。选择需要的技能，进入各自的官方仓库安装。
 
+## [抖音电商内容策略 · 七项资料包](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content.html)
+
+[下载总包](https://github.com/zhengzhentao86/ai-ecommerce-skills/releases/download/douyin-kit-v1.0.0/douyin-content-skills.zip)。先解压外层，再按需安装。
+
+1. [卖点转买点](https://zhengzhentao86.github.io/ai-ecommerce-skills/sell-point-to-buy-point.html) · [下载 ZIP](https://github.com/zhengzhentao86/sell-point-to-buy-point/releases/latest/download/sell-point-to-buy-point.zip)
+2. [人群挖掘](https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html) · [下载 ZIP](https://github.com/zhengzhentao86/persona-mining-skill/releases/latest/download/persona-mining.zip)
+3. [挖掘场景](https://zhengzhentao86.github.io/ai-ecommerce-skills/scene-mining.html) · [下载 ZIP](https://github.com/zhengzhentao86/scene-mining-skill/releases/latest/download/scene-mining.zip)
+4. [短视频拆解学习](https://zhengzhentao86.github.io/ai-ecommerce-skills/diagnosis.html) · [下载 ZIP](https://github.com/zhengzhentao86/doubao-video-diagnosis/releases/latest/download/doubao-video-diagnosis.zip)
+5. [视频对比复盘助手](https://zhengzhentao86.github.io/ai-ecommerce-skills/comparison.html) · [下载 ZIP](https://github.com/zhengzhentao86/doubao-video-comparison/releases/latest/download/doubao-video-comparison.zip)
+6. [抖音罗盘爆款采集](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html) · [下载 ZIP](https://github.com/zhengzhentao86/douyin-compass-rank-collector/releases/latest/download/douyin-compass-rank-collector.zip)
+7. [爆款复刻](https://zhengzhentao86.github.io/ai-ecommerce-skills/reverse-video-prompt.html) · [下载 ZIP](https://github.com/zhengzhentao86/reverse-video-prompt/releases/latest/download/reverse-video-prompt.zip)
+
 ## [问问镇涛｜AI 电商助手、商品视频提示词与爆款复刻](https://github.com/zhengzhentao86/wenwen-zhentao)
 
 从商品事实出发，写出分镜和提示词。也能按参考片换品复刻，排查包装变形与文字错误。
@@ -43,7 +55,7 @@
 
 > 这款杯子能单手开盖。帮我把卖点翻译成购买理由，别虚构功能。
 
-[源仓库](https://github.com/zhengzhentao86/sell-point-to-buy-point) · [使用说明](https://github.com/zhengzhentao86/sell-point-to-buy-point) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/sell-point-to-buy-point) · [使用说明](https://github.com/zhengzhentao86/sell-point-to-buy-point/blob/main/docs/INSTALLATION.md) · 未声明许可
 
     npx skills add zhengzhentao86/sell-point-to-buy-point --skill sell-point-to-buy-point
 
@@ -53,7 +65,7 @@
 
 > 单手开盖这个买点，通勤人群和办公室人群先拍谁？
 
-[源仓库](https://github.com/zhengzhentao86/persona-mining-skill) · [使用说明](https://github.com/zhengzhentao86/persona-mining-skill) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/persona-mining-skill) · [使用说明](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/docs/INSTALLATION.md) · 未声明许可
 
     npx skills add zhengzhentao86/persona-mining-skill --skill persona-mining
 
@@ -63,7 +75,7 @@
 
 > 通勤者一手拎包，怎么用三个场景拍出单手开盖的价值？
 
-[源仓库](https://github.com/zhengzhentao86/scene-mining-skill) · [使用说明](https://github.com/zhengzhentao86/scene-mining-skill) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/scene-mining-skill) · [使用说明](https://github.com/zhengzhentao86/scene-mining-skill/blob/main/docs/INSTALLATION.md) · 未声明许可
 
     npx skills add zhengzhentao86/scene-mining-skill --skill scene-mining
 
@@ -73,9 +85,9 @@
 
 > 给我一份随行杯的拍摄优先级，告诉我第一条拍什么、怎么验证。
 
-[源仓库](https://github.com/zhengzhentao86/douyin-content-strategy-skill) · [使用说明](https://github.com/zhengzhentao86/douyin-content-strategy-skill) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/douyin-content-strategy-skill) · [使用说明](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/docs/INSTALLATION.md) · 未声明许可
 
-    打开仓库 → 提示词模板 → 第 0 步一键全流程
+    npx skills add zhengzhentao86/douyin-content-strategy-skill --skill douyin-content-strategy-skill
 
 ## [抖音罗盘爆款榜采集](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-compass-rank-collector.html) · 素材采集
 
@@ -83,7 +95,7 @@
 
 > 整理近七天杯壶类目行业视频榜前十，标明日期和排名指标。
 
-[源仓库](https://github.com/zhengzhentao86/douyin-compass-rank-collector) · [使用说明](https://github.com/zhengzhentao86/douyin-compass-rank-collector) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/douyin-compass-rank-collector) · [使用说明](https://github.com/zhengzhentao86/douyin-compass-rank-collector/blob/main/docs/INSTALLATION.md) · 未声明许可
 
     npx skills add zhengzhentao86/douyin-compass-rank-collector --skill douyin-compass-rank-collector
 
@@ -93,7 +105,7 @@
 
 > 把我自己发的视频号原片保存到本地，告诉我文件在哪里。
 
-[源仓库](https://github.com/zhengzhentao86/download-wechat-channels) · [使用说明](https://github.com/zhengzhentao86/download-wechat-channels) · MIT
+[源仓库](https://github.com/zhengzhentao86/download-wechat-channels) · [使用说明](https://github.com/zhengzhentao86/download-wechat-channels/blob/main/docs/INSTALLATION.md) · MIT
 
     npx skills add zhengzhentao86/download-wechat-channels --skill download-wechat-channels
 
@@ -103,7 +115,7 @@
 
 > 给单手开盖的随行杯写一条 8 秒商品视频提示词，保留商标。
 
-[源仓库](https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer) · [使用说明](https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer) · MIT
+[源仓库](https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer) · [使用说明](https://github.com/zhengzhentao86/zhentao-product-video-prompt-writer/blob/main/docs/INSTALLATION.md) · MIT
 
     npx skills add zhengzhentao86/zhentao-product-video-prompt-writer --skill zhentao-product-video-prompt-writer
 
@@ -113,7 +125,7 @@
 
 > 照着这条参考片的运镜换成我的随行杯，只反推提示词。
 
-[源仓库](https://github.com/zhengzhentao86/reverse-video-prompt) · [使用说明](https://github.com/zhengzhentao86/reverse-video-prompt) · MIT
+[源仓库](https://github.com/zhengzhentao86/reverse-video-prompt) · [使用说明](https://github.com/zhengzhentao86/reverse-video-prompt/blob/main/docs/INSTALLATION.md) · MIT
 
     npx skills add zhengzhentao86/reverse-video-prompt --skill reverse-video-prompt
 
@@ -123,7 +135,7 @@
 
 > 在豆包工作里拆这条参考视频，给我一版可灵能用的复刻提示词。
 
-[源仓库](https://github.com/zhengzhentao86/doubao-reverse-video-prompt) · [使用说明](https://github.com/zhengzhentao86/doubao-reverse-video-prompt) · 未声明许可
+[源仓库](https://github.com/zhengzhentao86/doubao-reverse-video-prompt) · [使用说明](https://github.com/zhengzhentao86/doubao-reverse-video-prompt/blob/main/docs/INSTALLATION.md) · 未声明许可
 
     npx skills add zhengzhentao86/doubao-reverse-video-prompt --skill doubao-reverse-video-prompt
 

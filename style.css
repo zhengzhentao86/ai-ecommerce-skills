@@ -3,3 +3,5 @@
 input[type=search]{border:0;appearance:none}
 
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.filters button{background:transparent;border:1px solid #bbc9be;color:#244737;border-radius:40px;padding:7px 16px}.filters button[aria-pressed=true],.filters button:hover{color:white;background:#173d30;border-color:#173d30}.card h2{font-size:22px}.figure{height:76px}.figure i{font-size:30px}.cards{gap:16px}.links{row-gap:10px}.detail h1{font-size:clamp(35px,4.8vw,60px)}@media(max-width:800px){.filters button{padding:6px 12px}.hero p{max-width:320px}}
+
+.kitbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px 18px;margin-bottom:18px;background:#e3efde;color:#174931;border-radius:10px;font-weight:650}.links .bundle{padding:11px 18px;background:#173d30;color:white;border-radius:8px}.kitlist section{margin:0;padding:24px 0}.kitlist .eyebrow{margin:0}.kitlist h2{margin:8px 0}.kitlist p{margin:6px 0 12px}.kitlist h2 a{color:#172b25}.kitbar a:hover{text-decoration:underline}@media(max-width:550px){.kitbar{font-size:14px;padding:12px}}
