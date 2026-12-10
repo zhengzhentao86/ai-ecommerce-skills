@@ -1,0 +1,29 @@
+[
+  {
+    "name": "问问镇涛",
+    "version": "0.5.3",
+    "description": "AI电商 Skill · 问问镇涛｜商品视频提示词、带货视频创作、爆款复刻、提示词裂变、故事板与 AI 视频实操答疑。郑镇涛 · Chinese e-commerce assistant for product video prompts. CC BY-NC 4.0",
+    "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/wenwen.html",
+    "repository": "https://github.com/zhengzhentao86/wenwen-zhentao",
+    "install": "npx skills add zhengzhentao86/wenwen-zhentao --skill wenwen-zhentao zt",
+    "license": "CC BY-NC 4.0 · 商用需授权"
+  },
+  {
+    "name": "短视频诊断 S5",
+    "version": "1.0.1",
+    "description": "短视频诊断 Skill｜抖音视频分析、爆款视频拆解、AI拉片、带货视频分析。定位黄金三秒和卖点证据，输出逐秒时间线与 HTML 报告。郑镇涛 S5 · Short video diagnosis & video teardown for Douyin",
+    "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/diagnosis.html",
+    "repository": "https://github.com/zhengzhentao86/doubao-video-diagnosis",
+    "install": "npx skills add zhengzhentao86/doubao-video-diagnosis",
+    "license": "MIT"
+  },
+  {
+    "name": "多视频对比复盘 S6",
+    "version": "1.0.1",
+    "description": "多视频对比复盘 Skill｜批量视频分析、千川素材复盘、竞品视频分析、跑量素材对比与爆款规律提取。对照好差两组，输出可复拍模板。郑镇涛 S6 · Video comparison & ad creative analysis",
+    "url": "https://zhengzhentao86.github.io/ai-ecommerce-skills/comparison.html",
+    "repository": "https://github.com/zhengzhentao86/doubao-video-comparison",
+    "install": "npx skills add zhengzhentao86/doubao-video-comparison",
+    "license": "MIT"
+  }
+]

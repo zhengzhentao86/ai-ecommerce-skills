@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhengzhentao86.github.io/ai-ecommerce-skills/sitemap.xml

@@ -1,0 +1,8 @@
+# 郑镇涛 AI 电商技能库
+
+> 中文电商创作与短视频分析。按最终交付物选择技能。
+
+- [问问镇涛](https://zhengzhentao86.github.io/ai-ecommerce-skills/wenwen.html) 从商品事实出发，写出分镜和提示词。也能按参考片换品复刻，排查包装变形与文字错误。 [源文件](https://github.com/zhengzhentao86/wenwen-zhentao/blob/main/skills/wenwen-zhentao/SKILL.md)
+- [短视频诊断 S5](https://zhengzhentao86.github.io/ai-ecommerce-skills/diagnosis.html) 沿着时间线看开头、卖点和信任证据，找出下一版最值得重拍的镜头。 [源文件](https://github.com/zhengzhentao86/doubao-video-diagnosis/blob/main/SKILL.md)
+- [多视频对比复盘 S6](https://zhengzhentao86.github.io/ai-ecommerce-skills/comparison.html) 把好差两组放在一起，找共性也找反例，提炼可复拍的模板和下一轮测试方案。 [源文件](https://github.com/zhengzhentao86/doubao-video-comparison/blob/main/SKILL.md)
+- [机器可读目录](https://zhengzhentao86.github.io/ai-ecommerce-skills/skills.json)
